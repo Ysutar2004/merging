@@ -7,6 +7,7 @@ public class Parentex {
 
 	void hunt() {
 		System.out.println("hunting another animal");
+        System.out.println("hunting another animal by lion");
 	}
 
 	void walking() {
